@@ -3,12 +3,12 @@
 Materials for the "Angular: Getting Started" course on Pluralsight.
 
 ## Table of Contents
-1. [INSTALLING THE CODE] (#installing-the-code)
-2. [SIMPLE APPLICATION ARCHITECTURE] (#simple-application-architecture)
-3. [MODULE ARCHITECTURE] (#module-architecture)
+1. INSTALLING THE CODE
+2. SIMPLE APPLICATION ARCHITECTURE
+3. MODULE ARCHITECTURE
 
 
-## INSTALLING THE CODE <a name="installing-the-code"></a>
+## INSTALLING THE CODE
 The following are detailed instructions for installing the code so you can code along with the course.
 
 Ensure you have node installed.
@@ -31,8 +31,8 @@ In the same command window (or the Command property in VS Code), type npm start.
 
 The application should then compile and launch in your default browser.
 
-## SIMPLE APPLICATION ARCHITECTURE <a name="simple-application-architecture"></a>
+## SIMPLE APPLICATION ARCHITECTURE 
 ![application archeteture](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/SimpleApplicationArchitecture.png)
 
-## MODULE ARCHITECTURE <a name="module-architecture"></a>
+## MODULE ARCHITECTURE 
 ![Module Architecture](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/ModuleDiagram.png)
