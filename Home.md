@@ -40,7 +40,7 @@ The application should then compile and launch in your default browser.
 
 ## SCREENSHOTS
 ### Home Page
-![Home Page](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/home-screenshot.PNG
+![Home Page](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/home-screenshot.PNG)
 
 ### Products List
 ![Products List Page](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/product-list-screen-shot.PNG)
