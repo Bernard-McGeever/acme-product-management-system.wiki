@@ -1,11 +1,12 @@
-# ACME Product Management System
+# ACME PRODUCT MANEGEMENT SYSTEM
 ## An Angular Project following Angular Getting Started by Deborah Kurata
 Materials for the "Angular: Getting Started" course on Pluralsight.
 
-## Table of Contents
-1. INSTALLING THE CODE
-2. SIMPLE APPLICATION ARCHITECTURE
-3. MODULE ARCHITECTURE
+## TABLE OF CONTENTS
+1. Installing the code
+2. Simple Application Architecture
+3. Module Architecture
+4. Screenshots
 
 
 ## INSTALLING THE CODE
@@ -32,7 +33,17 @@ In the same command window (or the Command property in VS Code), type npm start.
 The application should then compile and launch in your default browser.
 
 ## SIMPLE APPLICATION ARCHITECTURE 
-![application archeteture](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/SimpleApplicationArchitecture.png)
+![Simple Application Architecture](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/simple-application-architecture.png)
 
 ## MODULE ARCHITECTURE 
-![Module Architecture](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/ModuleDiagram.png)
+![Module Architecture](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/module-architecture.png)
+
+## SCREENSHOTS
+### Home Page
+![Home Page](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/home-screenshot.PNG
+
+### Products List
+![Products List Page](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/product-list-screen-shot.PNG)
+
+### Product Detail 
+![Product Detail Page](https://github.com/Bernard-McGeever/acme-product-management-system/blob/main/src/assets/images/product-detais-screenshot.PNG)
